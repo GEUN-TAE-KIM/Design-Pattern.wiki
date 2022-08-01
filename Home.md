@@ -1,1 +1,3 @@
-Welcome to the Design-Pattern wiki!
+## 각 패턴에 관한 내용을 정리한 내용
+/n
+ll
