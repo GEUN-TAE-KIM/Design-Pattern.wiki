@@ -1,3 +1,4 @@
 각 패턴에 관한 내용을 정리한 내용
 
+https://github.com/GEUN-TAE-KIM/Design-Pattern/wiki/%EA%B5%AC%EC%A1%B0
 
